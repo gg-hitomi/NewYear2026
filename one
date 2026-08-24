@@ -1,0 +1,22 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Summer2026
+{
+    var summer2026 = new List<string>
+    {
+        "花火",
+        "アイス",
+        "旅行",
+        "エージェント開発",
+        "新しい技術との出会い"
+    };
+
+    foreach (var memory in summer2026)
+    {
+        Console.WriteLine(memory);
+    };
+}
